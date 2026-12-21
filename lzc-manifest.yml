@@ -10,8 +10,8 @@ application:
 services:
   pocket-id:
     # ghcr.io/pocket-id/pocket-id:v2.0.1
-    # upstream: ghcr.io/pocket-id/pocket-id:v3.2.0
-    image: registry.lazycat.cloud/czyt/pocket-id/pocket-id:05fe0604aea335f9
+    # upstream: ghcr.io/pocket-id/pocket-id:v3.3.0
+    image: registry.lazycat.cloud/czyt/pocket-id/pocket-id:9ac770476b7a8613
     environment:
 {{if .U.enable_custom_domain}}
       - APP_URL=https://{{.U.custom_domain}}
